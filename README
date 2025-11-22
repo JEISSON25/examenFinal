@@ -1,0 +1,8 @@
+# Proyecto libreria
+Este proyecto Django tiene un modelo simple `Libro` con los campos:
+titulo y autor
+## Migraciones
+Crear migraciones:
+python manage.py makemigrations
+## para aplicar los test
+ python manage.py test books
