@@ -25,4 +25,5 @@ router.register(r'libro', LibroViewSet)
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/', include(router.urls)),
+    path('', include(router.urls)),
 ]
